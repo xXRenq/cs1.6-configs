@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>~*~ iw's CS 1.6 Config Vault ~*~ Welcome to my homepage!!!</title>
+<style>
+  body {
+    margin: 0; padding: 8px;
+    background-color: #000066;
+    background-image: repeating-linear-gradient(45deg, #000066 0 6px, #000099 6px 12px);
+    color: #FFFF00;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 15px;
+  }
+  a:link { color: #00FFFF; }
+  a:visited { color: #FF66FF; }
+  a:hover { color: #FF0000; background: #FFFF00; }
+  #wrap { max-width: 800px; margin: 0 auto; }
+  table.main { width: 100%; border: 6px ridge #C0C0C0; background: #C0C0C0; border-spacing: 4px; }
+  td { vertical-align: top; }
+  .title {
+    text-align: center; background: linear-gradient(#FF0000, #660000);
+    border: 4px outset #FFCC00; padding: 10px;
+  }
+  .title h1 {
+    margin: 0; font-family: Impact, "Arial Black", sans-serif; font-size: 28px;
+    color: #FFFF00; text-shadow: 3px 3px #000, -1px -1px #00FF00; letter-spacing: 1px;
+  }
+  .title .sub { color: #00FF00; font-family: "Courier New", monospace; font-weight: bold; }
+  .rainbow { height: 6px; background: linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,magenta,red); border: 1px solid #000; margin: 6px 0; }
+  .side { width: 170px; background: #003300; border: 3px inset #888; color: #00FF00; font-family: Verdana, Arial, sans-serif; font-size: 12px; padding: 6px; }
+  .side h3 { margin: 4px 0; background: #00AA00; color: #000; text-align: center; border: 2px outset #66FF66; font-size: 12px; }
+  .side ul { padding-left: 18px; margin: 6px 0; }
+  .content { background: #FFFFCC; color: #000; border: 3px inset #888; padding: 10px; font-family: Verdana, Arial, sans-serif; font-size: 14px; }
+  .content h2 { font-family: "Times New Roman", serif; color: #CC0000; text-align: center; font-size: 24px; margin: 6px 0; text-decoration: underline; font-style: italic; }
+  .content a:link { color: #0000FF; } .content a:visited { color: #800080; } .content a:hover { color: #FFF; background: #FF0000; }
+  .bevel { border: 3px ridge #FF9900; background: #FFFFFF; padding: 8px; margin: 10px 0; }
+  .dlbox { text-align: center; background: #FFCCCC; border: 4px double #CC0000; padding: 14px; margin: 14px 0; }
+  .dlbtn {
+    display: inline-block; padding: 14px 28px; font-family: Arial, sans-serif; font-weight: bold; font-size: 18px;
+    color: #000 !important; text-decoration: none; background: #D4D0C8;
+    border: 4px outset #FFFFFF; border-right-color: #404040; border-bottom-color: #404040;
+    cursor: pointer;
+  }
+  .dlbtn:hover { background: #FFFF99 !important; color: #000 !important; }
+  .dlbtn:active { border-style: inset; box-shadow: none; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { visibility: hidden; } }
+  marquee { background: #000; color: #00FF00; font-family: "Courier New", monospace; border: 3px inset #888; padding: 3px; font-weight: bold; }
+  .construction {
+    text-align: center; font-family: Arial, sans-serif; font-weight: bold; color: #000;
+    background: repeating-linear-gradient(45deg, #D8B040 0 14px, #555 14px 28px);
+    padding: 4px; font-size: 12px; margin: 10px 0; border: 3px solid #000;
+  }
+  .construction span { background: #FFCC00; padding: 2px 10px; border: 2px solid #000; display: inline-block; }
+  .videobox { background: #000; border: 6px ridge #00CC00; padding: 8px; text-align: center; }
+  .videobox h2 { color: #00FF00; text-shadow: 2px 2px #FF0000; font-size: 22px; font-family: Impact, sans-serif; font-style: normal; text-decoration: none; letter-spacing: 2px; }
+  .videobox .ratio { position: relative; width: 100%; max-width: 480px; margin: 0 auto; padding-top: min(56.25%, 270px); border: 4px outset #888; background: #111; }
+  .ratio iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .badge { display: inline-block; font: bold 10px Verdana, sans-serif; border: 2px outset #ccc; padding: 2px 5px; margin: 2px; background: #333; color: #fff; }
+  .badge.a { background: #0000AA; } .badge.b { background: #AA0000; } .badge.c { background: #006600; }
+  table.cfg { width: 100%; border-collapse: collapse; background: #fff; border: 3px ridge #888; }
+  table.cfg td, table.cfg th { border: 1px solid #666; padding: 4px; font-size: 13px; }
+  table.cfg th { background: #000099; color: #FFFF00; }
+  code { font-family: "Courier New", monospace; background: #EEE; padding: 0 3px; }
+  .footer { text-align: center; font-size: 11px; color: #AAA; font-family: Verdana, sans-serif; margin-top: 10px; }
+  @media (max-width: 640px) {
+    td.side, td.contentcell { display: block; width: auto !important; }
+    .title h1 { font-size: 28px; }
+    .dlbtn { font-size: 18px; padding: 12px 16px; }
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+
+<table class="main">
+<tr><td colspan="2">
+  <div class="title">
+    <h1>~* iW's CS 1.6 CONFIG VAULT *~</h1>
+    <div class="sub">&gt;&gt; the #1 source for my config.cfg on the whole internet &lt;&lt;</div>
+    <div class="rainbow"></div>
+    <span style="color:#FFF;font-weight:bold;font-size:13px;">&#9733; UPDATED RECENTLY &#9733;</span>
+  </div>
+</td></tr>
+
+<tr>
+<td class="side">
+  <h3>:: MENU ::</h3>
+  <ul>
+    <li><a href="#download">Download</a></li>
+    <li><a href="#whatsinside">What's inside</a></li>
+    <li><a href="#install">How to install</a></li>
+    <li><a href="#movies">My movies</a></li>
+  </ul>
+  <h3>:: ME ::</h3>
+  <p>Nick: iw (xXRenq)<br>Game: CS 1.6<br>Fav map: de_dust2<br>Fav gun: AK47 (duh)</p>
+  <h3>:: BADGES ::</h3>
+  <div style="text-align:center">
+    <span class="badge a">Best viewed in 1024x768</span>
+    <span class="badge b">Made with Notepad</span>
+  </div>
+</td>
+
+<td class="content contentcell">
+
+  <h2>Hi, welcome!!!</h2>
+  <p>
+    Hello and welcome to my page! This is where I keep my <b>Counter-Strike 1.6</b> configs so I can
+    grab them whenever I reinstall Windows (which is a lot). Feel free to download and use them too,
+    just don't say they're yours, thx. <i>Frag on!</i>
+  </p>
+  <p style="text-align:center;font-style:italic;color:#CC0000;"><b>(yes it's ugly and over the top on purpose)</b></p>
+
+  <div class="dlbox" id="download">
+    <h2 style="margin-top:0">DOWNLOAD MY CONFIGS</h2>
+    <p><b>Hosted on MediaFire, 100% free</b></p>
+    <!-- PUT YOUR MEDIAFIRE LINK IN THE HREF BELOW -->
+    <a class="dlbtn" id="dlbtn" href="https://www.mediafire.com/file/ynu75p93liz5dkg/config_and_models_1.rar/file">
+      &#128190; CLICK HERE TO DOWNLOAD
+    </a>
+    <p><small>(opens MediaFire in this window, press the green button there)</small></p>
+  </div>
+
+  <div class="bevel" id="whatsinside">
+    <h2 style="font-size:22px">What's in the zip?</h2>
+    <table class="cfg">
+      <tr><th>File</th><th>What it does</th></tr>
+      <tr><td><code>config.cfg</code></td><td>Main config: sensitivity, rates, crosshair, key binds.</td></tr>
+      <tr><td><code>userconfig.cfg</code></td><td>Extra binds and aliases that load at startup.</td></tr>
+      <tr><td><code>autoexec.cfg</code></td><td>Runs on launch: net settings and cl_ commands.</td></tr>
+      <tr><td><code>video / sound settings</code></td><td>Resolution, FPS tweaks and audio settings.</td></tr>
+    </table>
+    <p><small>( ͡° ͜ʖ ͡°)</small></p>
+  </div>
+
+  <div class="bevel" id="install">
+    <h2 style="font-size:22px">How to install (easy!!)</h2>
+    <ol>
+      <li>Download the zip with the big button.</li>
+      <li>Unzip it (WinRAR or 7-Zip).</li>
+      <li>Back up your old files first! Seriously!</li>
+      <li>Copy the files into <code>cstrike</code> in your CS 1.6 folder.</li>
+      <li>Start the game and enjoy being pro.</li>
+    </ol>
+  </div>
+
+  <hr size="4" color="#CC0000">
+
+  <div class="videobox" id="movies">
+    <h2>CHECK OUT MY FRAGS!!!</h2>
+    <p style="color:#E8D880;font-family:'Comic Sans MS',cursive;">MY CS 1.6 MOVIES (best with speakers ON)</p>
+    <div class="ratio">
+      <!-- PUT YOUR YOUTUBE EMBED LINK IN THE SRC BELOW (youtube.com/embed/VIDEO_ID) -->
+      <iframe
+        src="https://www.youtube.com/embed/-65w8BG4byw"
+        title="iw's YouTube videos"
+        allowfullscreen loading="lazy"></iframe>
+    </div>
+    <p>
+      <a href="https://www.youtube.com/@iwiwiw2" style="color:#00FFFF;font-weight:bold;font-size:16px;">&gt;&gt; VISIT MY YOUTUBE CHANNEL &lt;&lt;</a>
+    </p>
+  </div>
+
+  <p style="text-align:center">
+    <img alt="" width="1" height="1" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
+    <b>Please sign my guestbook!</b> <small>(it broke in 2007, email me instead)</small>
+  </p>
+
+</td>
+</tr>
+</table>
+
+<div class="footer">
+  <hr color="#FFFF00">
+  &copy; 2004&ndash;2026 iw &bull; Counter-Strike is a trademark of Valve. This page is not affiliated with Valve. <br>
+  Best viewed in 1024x768 with Internet Explorer 6.0 &bull; Hosted on a free web host that nobody remembers
+</div>
+
+</div>
+</body>
+</html>
